@@ -2,29 +2,26 @@
   box-sizing: border-box;
 }
 
-:root {
-  --accent-color: #e4b20d;     
-  --secondary-color: #edd865;  
-  --tertiary-color: #f3f0e6;
+h1 {
+  color: rgb(8, 51, 8);
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 35px;          
+  text-align: center;      
+  letter-spacing: 2px;                        
 }
 
-h1 {
-  color: var(--accent-color);
-  font-size: 50px;          
-  font-weight: 900; 
-  text-align: left;      
-  letter-spacing: 8px;
-  margin: 0;                
-  line-height: 1.1;         
+.hero {
+  background-color: rgb(150, 187, 150);
+  padding: 10px 10px;
 }
 
 body {
   margin: 0;
-  background-color: var(--tertiary-color);
+  background-color: whitesmoke;
 }
 
 h2 {
-  color: var(--secondary-color);
+  color: brown;
   margin-top: 2px;
   font-weight: 300;
 }
@@ -37,15 +34,6 @@ h2 {
     width: auto;
 }
 
-.hero {
-    background-image: url("imgs/torrevelasca.jpg");
-    background-size: cover;
-    background-position: center;
-    min-height: 80vh;
-    padding: 130px 40px 40px 40px;
-    color: rgba(255, 255, 255, 0.701);
-    padding-left: 20px;
-}
 .hero a {
     color: rgba(255, 255, 255, 0.726);
 }
@@ -113,10 +101,6 @@ footer {
     font-size: 12px;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
-}
 
 .hero b,
 .hero ul {
