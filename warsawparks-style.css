@@ -4,15 +4,15 @@
 
 h1 {
   color: rgb(8, 51, 8);
-  font-family: 'Helvetica Neue', Arial, sans-serif;
-  font-size: 35px;          
+  font-family: bebas neue, sans-serif;
+  font-size: 20px;          
   text-align: center;      
-  letter-spacing: 2px;                        
+  letter-spacing: 4px;                        
 }
 
 .hero {
   background-color: rgb(150, 187, 150);
-  padding: 10px 10px;
+  padding: 5px 5px;
 }
 
 body {
