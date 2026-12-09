@@ -40,10 +40,10 @@ footer {
     text-align: center;
     font-family: bebas neue, sans-serif;
     letter-spacing: 2px;
-    padding: 5px;
+    padding: 25px 5px 5px 5px;
     background-color: rgb(150, 187, 150);
     color: rgb(8, 51, 8);
-    font-size: 12px;
+    font-size: 16px;
     margin-bottom: 0;
 }
 
@@ -57,6 +57,23 @@ body {
 .carousel-item img {
   height: 450px;
   object-fit: cover;
+  postion: relative;
+}
+
+.carousel-caption {
+  left: 30px;          
+  right: auto;         
+  bottom: 10px; 
+  padding-bottom: 5px;       
+  text-align: left;    
+}
+
+.carousel-caption h5 {
+  font-family: 'Bebas Neue', sans-serif; 
+  font-size: 20px;
+  letter-spacing: 2px;
+  color: #ffffff;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.844);
 }
 
 
