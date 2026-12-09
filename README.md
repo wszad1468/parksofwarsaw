@@ -1,13 +1,10 @@
-# Parks of Warsaw
+# Parks of Warsaw <!-- omit in toc -->
 
-## Table of Contents
-
-- [Parks of Warsaw](#parks-of-warsaw)
-  - [Table of Contents](#table-of-contents)
-  - [Introduction](#introduction)
-  - [Project Background](#project-background)
-  - [Website Content](#website-content)
-  - [Website Creation](#website-creation)
+## Table of Contents <!-- omit in toc -->
+- [Introduction](#introduction)
+- [Project Background](#project-background)
+- [Website Content](#website-content)
+- [Website Creation](#website-creation)
 
 ## Introduction
 
