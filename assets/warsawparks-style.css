@@ -9,7 +9,7 @@ h1 {
 
 .hero {
   background-color: rgb(150, 187, 150);
-  padding: 5px 5px;
+  padding: 25px 5px 15px 5px;
 }
 
 .main-nav {
@@ -53,6 +53,13 @@ body {
   min-height: 100vh;
   background-color: #f9f8f4;
 }
+
+.carousel-item img {
+  height: 450px;
+  object-fit: cover;
+}
+
+
 
 
 
