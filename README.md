@@ -1,10 +1,18 @@
 # Parks of Warsaw <!-- omit in toc -->
 
+Wiktoria Szadkowska
+[My GitHub profile](https://github.com/wszad1468)
+
 ## Table of Contents <!-- omit in toc -->
 - [Introduction](#introduction)
 - [Project Background](#project-background)
 - [Website Content](#website-content)
 - [Website Creation](#website-creation)
+- [AI Usage](#ai-usage)
+- [Future of The Project](#future-of-the-project)
+- [Lessons learnt](#lessons-learnt)
+- [Sources](#sources)
+- [The End](#the-end)
 
 ## Introduction
 
@@ -27,3 +35,54 @@ On the website, you will find descriptions and photos of various parks, as well 
 The photos and information were sourced primarily from official city websites. A full list of sources for all files and information used is available at the end of the presentation.
 
 ## Website Creation 
+
+This website was created as a final project for the Web Communication course at the Università degli Studi di Milano. The goal of the project was to combine web development skills with a personal touch by showcasing Warsaw's green spaces to an international audience.
+
+The website was built using Visual Studio Code. The entire project was developed with HTML, JavaScript, CSS, and Markdown, applying most of the concepts and techniques learned during the classes. To ensure a clean layout and full responsiveness across both desktop and mobile devices, the Bootstrap framework was also integrated into the design.
+
+## AI Usage
+
+During the creation of this website, artificial intelligence (specifically Google Gemini) was utilized in specific scenarios to support the learning process:
+
+- troubleshooting errors: Helping to diagnose bugs and inconsistencies in the code to understand the root cause of issues.
+- understanding code and documentation: Explaining code structures and information from class presentations as well as external sources (such as the official Bootstrap documentation).
+- efficient problem-solving: Serving as a faster and more accessible way to find relevant technical information when standard online searches fell short.
+
+All final code decisions, structure, and implementation were written and verified manually by the author.
+
+## Future of The Project
+
+The website currently features information about some of Warsaw's most popular and iconic parks, though one of the future goals can be to expand the content to include more—or perhaps even all—of the city's parks.
+
+Another future direction for the platform is, naturally, the development of a mobile application. 
+
+Additionally, an 'Events' section could be introduced to highlight current and upcoming activities in each of the featured parks.
+
+## Lessons learnt
+
+I learned a great deal while building this website—first and foremost, that creating an aesthetically pleasing, responsive, and well-structured site is no easy task; it takes a lot of time and, above all, a substantial amount of code.
+
+I realized the importance of attention to detail and patience when debugging... sometimes a single missing character, a typo in a class name, or the wrong file order would affect the entire layout.
+
+## Sources
+
+Throughout the development of the website and while researching information for its content, I relied on a variety of external sources. Below are the links to all of them, along with a brief explanation of how each was used:
+
+Creating the website (code aid):
+- https://getbootstrap.com/docs/5.3/getting-started/introduction/
+- https://webdesignplayground.io/lessons/
+- https://www.w3schools.com/
+- presentations from Web Communication class
+- AI - Google Gemini
+
+Content creation:
+- https://eko.um.warszawa.pl/parki
+- https://zzw.waw.pl/nasze-tereny/parki/
+- https://warszawa19115.pl/-/parki-skwery-zielence
+
+## The End
+
+Thank you! 
+
+
+

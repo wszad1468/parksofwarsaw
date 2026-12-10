@@ -13,14 +13,10 @@ h1 {
 }
 
 .main-nav {
-  display: flex;
-  justify-content: center;
   gap: 35px;
-  margin-top: 30px;
 }
 
 .main-nav a {
-  text-decoration: none;
   color: rgb(85, 114, 47);
   font-family: bebas neue, sans-serif;
   font-size: 20px;          
@@ -75,6 +71,9 @@ body {
   color: #ffffff;
   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.844);
 }
+
+
+
 
 
 
