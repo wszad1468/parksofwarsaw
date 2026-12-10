@@ -16,7 +16,7 @@ Wiktoria Szadkowska
 
 ## Introduction
 
-This website was created for travelers from all over the world who love spending time in nature and, whenever they visit a new city, want to explore its greener side—its parks, squares, and other green spaces.
+This website was created for travelers from all over the world who love spending time in nature and, whenever they visit a new city, want to explore its greener side — its parks, squares, and other green spaces.
 
 ## Project Background
 
@@ -56,7 +56,8 @@ The website currently features information about some of Warsaw's most popular a
 
 Another future direction for the platform is, naturally, the development of a mobile application. 
 
-Additionally, an 'Events' section could be introduced to highlight current and upcoming activities in each of the featured parks.
+Additionally, an 'Events' section could be introduced to highlight current and upcoming activities in each of the featured parks. 
+What also could be interesting is a section for people's reviews.
 
 ## Lessons learnt
 
