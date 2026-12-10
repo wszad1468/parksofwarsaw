@@ -72,6 +72,7 @@ Creating the website (code aid):
 - https://getbootstrap.com/docs/5.3/getting-started/introduction/
 - https://webdesignplayground.io/lessons/
 - https://www.w3schools.com/
+- https://validator.w3.org/
 - presentations from Web Communication class
 - AI - Google Gemini
 
@@ -79,6 +80,7 @@ Content creation:
 - https://eko.um.warszawa.pl/parki
 - https://zzw.waw.pl/nasze-tereny/parki/
 - https://warszawa19115.pl/-/parki-skwery-zielence
+- 
 
 ## The End
 

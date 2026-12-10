@@ -8,7 +8,7 @@ h1 {
 }
 
 .hero {
-  background-color: rgb(150, 187, 150);
+  background-color: rgb(158, 182, 143);
   padding: 25px 5px 15px 5px;
 }
 
@@ -27,7 +27,7 @@ h1 {
 }
 
 .hero .main-nav a:hover {
-  background-color: rgb(75, 118, 75);
+  background-color: rgb(93, 114, 85);
   color: rgb(8, 51, 8);
   transition: background-color 0.3s, color 0.3s;
 }
@@ -47,7 +47,7 @@ body {
   margin: 0;
   padding: 0; 
   min-height: 100vh;
-  background-color: #f9f8f4;
+  background-color: #f8f2df;
 }
 
 .carousel-item img {
@@ -72,21 +72,31 @@ body {
   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.844);
 }
 
-
-
-
-
-
-
-
-
-h2 {
-  color: rgb(8, 51, 8);
+.section-title {
+  color: rgb(85, 114, 47);
   font-family: bebas neue, sans-serif;
-  font-size: 12px;          
+  font-size: 26px;          
   text-align: center;      
   letter-spacing: 2px;
+} 
+
+.section-description {
+  color: rgb(0, 0, 0);
+  font-family: arial, sans-serif;
+  font-size: 16px;          
+  text-align: center;   
+  max-width: 650px;
+  line-height: 1.6;
+  margin: 0 auto;   
+  letter-spacing: 0px;
 }
+
+
+
+
+
+
+
 
 
 
@@ -110,11 +120,7 @@ h2 {
     padding: 0 20px;
 }
 
-.section-title {
-    color: var(--accent-color);
-    margin-bottom: 24px;
-    font-weight: 1000;
-}
+
 
 .articles-grid {
     display: flex;
@@ -162,10 +168,7 @@ h2 {
 
 
 
-.hero b,
-.hero ul {
-  color: white;
-}
+
 
 
 
