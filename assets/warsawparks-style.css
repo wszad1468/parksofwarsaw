@@ -171,7 +171,25 @@ body {
   transition: background-color 0.3s;
 }
 
+.future-list {
+  font-family: arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  padding-left: 24px;
+  max-width: 720px;
+  margin: 0 auto;
+}
 
+.future-list li {
+  margin-bottom: 14px;
+  padding-left: 6px;
+}
+
+.future-list li::marker {
+  color: rgb(85, 114, 47);
+  font-size: 20px;
+}
 
 
 
