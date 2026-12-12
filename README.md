@@ -42,7 +42,7 @@ The website was built using Visual Studio Code. The entire project was developed
 
 ## AI Usage
 
-During the creation of this website, artificial intelligence (specifically Google Gemini) was utilized in specific scenarios to support the learning process:
+During the creation of this website, artificial intelligence was utilized in specific scenarios to support the learning process:
 
 - troubleshooting errors: Helping to diagnose bugs and inconsistencies in the code to understand the root cause of issues.
 - understanding code and documentation: Explaining code structures and information from class presentations as well as external sources (such as the official Bootstrap documentation).
@@ -75,7 +75,7 @@ Creating the website (code aid):
 - https://www.w3schools.com/
 - https://validator.w3.org/
 - presentations from Web Communication class
-- AI - Google Gemini
+- Artificial Intelligence
 
 Content creation:
 - https://eko.um.warszawa.pl/parki
@@ -84,6 +84,8 @@ Content creation:
 - https://pl.wikipedia.org/wiki/Tereny_zieleni_w_Warszawie
 - https://wilanow-palac.pl/
 - https://www.lazienki-krolewskie.pl/pl
+- https://mokotowskiepark.com/pl
+- https://parkpraski.pl/
 
 ## The End
 
