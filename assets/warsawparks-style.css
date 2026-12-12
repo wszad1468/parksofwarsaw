@@ -217,6 +217,17 @@ body {
   text-decoration: underline;
 }
 
+.map-container {
+  max-width: 960px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid rgba(85, 114, 47, 0.25);
+}
+
+.map-container iframe {
+  border: 0;
+}
+
 
 
 
