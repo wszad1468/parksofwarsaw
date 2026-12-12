@@ -191,7 +191,31 @@ body {
   font-size: 20px;
 }
 
+.contact-img {
+  width: 210px;
+  height: auto;
+  flex-shrink: 0;
+  border-radius: 14px;
+  border: 2px solid rgba(85, 114, 47, 0.25);
+}
 
+.author-text {
+  font-family: arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: rgb(33, 37, 41);
+}
+
+.contact-link {
+  color: rgb(85, 114, 47);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-link:hover {
+  color: rgb(46, 66, 21);
+  text-decoration: underline;
+}
 
 
 
