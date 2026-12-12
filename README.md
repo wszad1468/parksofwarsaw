@@ -83,6 +83,7 @@ Content creation:
 - https://warszawa19115.pl/-/parki-skwery-zielence
 - https://pl.wikipedia.org/wiki/Tereny_zieleni_w_Warszawie
 - https://wilanow-palac.pl/
+- https://www.lazienki-krolewskie.pl/pl
 
 ## The End
 
