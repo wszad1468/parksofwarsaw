@@ -74,6 +74,13 @@ Creating the website (code aid):
 - https://webdesignplayground.io/lessons/
 - https://www.w3schools.com/
 - https://validator.w3.org/
+- https://revealjs.com/themes/
+- https://quarto.org/docs/presentations/revealjs/
+- https://developer.mozilla.org/en-US/docs/Web/API/Document/DOMContentLoaded_event
+- https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll
+- https://html.spec.whatwg.org/
+- https://kurshtml.com/index.php
+- https://developer.mozilla.org/en-US/docs/Web/CSS
 - presentations from Web Communication class
 - Artificial Intelligence
 
