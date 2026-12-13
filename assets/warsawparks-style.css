@@ -1,7 +1,7 @@
 
 h1 {
   color: rgb(8, 51, 8);
-  font-family: bebas neue, sans-serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 40px;          
   text-align: center;      
   letter-spacing: 4px;                        
@@ -18,7 +18,7 @@ h1 {
 
 .main-nav a {
   color: rgb(85, 114, 47);
-  font-family: bebas neue, sans-serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 20px;          
   text-align: center;      
   letter-spacing: 2px;
@@ -34,7 +34,7 @@ h1 {
 
 footer {
     text-align: center;
-    font-family: bebas neue, sans-serif;
+    font-family: 'Bebas Neue', sans-serif;
     letter-spacing: 2px;
     padding: 25px 5px 5px 5px;
     background-color: rgba(85, 114, 47, 0.25);
@@ -43,9 +43,7 @@ footer {
     margin-bottom: 0;
 }
 
-body {
-  margin: 0;
-  padding: 0; 
+body { 
   min-height: 100vh;
   background-color: #f9f7f1;
 }
@@ -53,7 +51,6 @@ body {
 .carousel-item img {
   height: 450px;
   object-fit: cover;
-  postion: relative;
 }
 
 .carousel-caption {
@@ -74,7 +71,7 @@ body {
 
 .section-title {
   color: rgb(85, 114, 47);
-  font-family: bebas neue, sans-serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 26px;          
   text-align: center;      
   letter-spacing: 2px;
@@ -82,7 +79,7 @@ body {
 
 .section-description {
   color: rgb(0, 0, 0);
-  font-family: arial, sans-serif;
+  font-family: 'arial', sans-serif;
   font-size: 16px;          
   text-align: center;   
   max-width: 650px;
@@ -101,11 +98,10 @@ body {
 }
 
 .stats-text {
-  font-family: arial, sans-serif;
+  font-family: 'arial', sans-serif;
   color: rgb(0, 0, 0);
   font-size: 16px;
   letter-spacing: 0px;
-  text-align: center;
   text-align: center;
 }
 
@@ -131,7 +127,7 @@ body {
 
 .card-title {
   color: rgb(85, 114, 47);
-  font-family: bebas neue, sans-serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 22px;          
   text-align: center;      
   letter-spacing: 2px;
@@ -147,20 +143,18 @@ body {
 
 .card-text {
   color: rgb(0, 0, 0);
-  font-family: arial, sans-serif;
+  font-family: 'arial', sans-serif;
   font-size: 14px;          
   text-align: left;      
   letter-spacing: 0px;
 }
 
 .btn-card {
-  display: inline-block;
   padding: 10px 20px;
   background-color: rgb(85, 114, 47);
   color: #fff;
-  text-decoration: none;
   border-radius: 5px;
-  font-family: bebas neue, sans-serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 16px;          
   letter-spacing: 2px;
 }
@@ -172,7 +166,7 @@ body {
 }
 
 .future-list {
-  font-family: arial, sans-serif;
+  font-family: 'arial', sans-serif;
   font-size: 16px;
   line-height: 1.6;
   color: rgb(0, 0, 0);
@@ -200,7 +194,7 @@ body {
 }
 
 .author-text {
-  font-family: arial, sans-serif;
+  font-family: 'arial', sans-serif;
   font-size: 17px;
   line-height: 1.6;
   color: rgb(33, 37, 41);
@@ -256,7 +250,7 @@ body {
 
 .park-description-text,
 .park-description-details {
-  font-family: arial, sans-serif;
+  font-family: 'arial', sans-serif;
   font-size: 16px;
   line-height: 1.6;
   color: rgb(33, 37, 41);
@@ -264,23 +258,6 @@ body {
 
 .park-description-details {
   background-color: rgba(255, 255, 255, 0.55);
-}
-
-.park-btn {
-  background-color: rgb(85, 114, 47);
-  color: white;
-  font-family: arial, sans-serif;
-  font-size: 15px;
-  font-weight: bold;
-  padding: 8px 20px;
-  border-radius: 8px;
-  border: none;
-}
-
-.park-btn:hover,
-.park-btn:focus {
-  background-color: rgb(46, 66, 21);
-  color: white;
 }
 
 .park-detail-img {
