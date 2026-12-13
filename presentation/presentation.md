@@ -85,11 +85,14 @@ What also could be interesting is a section for people's reviews.
 
 ## Lessons learnt
 
-I learned a great deal while building this website... First and foremost, that creating an aesthetically pleasing, responsive, and well-structured site is no easy task; it takes a lot of time and, above all, a substantial amount of code.
+I learned a great deal while building this website... First and foremost, that creating an aesthetically pleasing, responsive, and well-structured site is no easy task. It takes a lot of time and a lot of code. I didn't expect to spend so much time on choosing the right color or size of things on my site :D
 
-<br></br>
+---
 
-I realized the importance of attention to detail and patience when debugging... sometimes a single missing character, a typo in a class name, or the wrong file order would affect the entire layout.
+I realized the importance of attention to detail and patience when debugging... a single missing character, a typo or the wrong file order (happened a lot) would affect the entire thing.
+
+But the most important thing that I've learned is that building a website is amazing - from nothing you can create such a complex web-space!
+
 
 ## Sources
 
